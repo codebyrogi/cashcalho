@@ -220,3 +220,24 @@ main {
     text-align: right;
 }
 
+.transactions-table td.income {
+    color: var(--color-income);
+    font-weight: 600;
+}
+
+.transactions-table td.expense {
+    color: var(--color-expense);
+    font-weight: 600;
+}
+
+.transactions-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.transactions-table tbody tr {
+    transition: background-color 0.2s ease;   
+}
+
+.transactions-table tbody tr:hover {
+    background-color: var(--color-hover);
+}
